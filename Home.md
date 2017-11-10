@@ -1,6 +1,6 @@
 Welcome to the Lab_sipm wiki!
 
-In this repository we want to put the codes for the analysis of the signals acquired at the Lab.
+In this repository we want to put the codes for the analysis of the signals acquired at the Torino SiPM4Astroparticle Lab.
 We are currently using the CAEN DT 5751 Digitizer (with its acquisition sw: "wavedump").
 The signals come from different SiPMs and amplifiers under test.
 
