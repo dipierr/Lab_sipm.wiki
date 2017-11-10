@@ -4,7 +4,7 @@ In this repository we want to put the codes for the analysis of the signals acqu
 We are currently using the CAEN DT 5751 Digitizer (with its acquisition sw: "wavedump").
 The signals come from different SiPMs and amplifiers under test.
 
-These sw tools are based on ROOT (cern), which then is a prerequisite.
+These sw tools are based on ROOT (https://root.cern.ch/), which then is a prerequisite.
 The tools are: 
 1. a ROOT macro for displaying the traces (display_traces_1ch.C)
 2. a skeleton cpp code for reading the traces and extracting information (sipm_spectrum.cxx). 
