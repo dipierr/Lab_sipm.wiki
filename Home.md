@@ -10,10 +10,15 @@ The tools are:
 2. a skeleton cpp code for reading the traces and extracting information (sipm_spectrum.cxx). 
 
 **Usage of display_traces_1ch.C**
+
 root$ .L display_traces_1ch.C
+
 root$ display_traces_1ch("wave0_ExtTrg-Pd1.txt")
+
 where "wave0_ExtTrg-Pd1.txt" is the file with input data
 
 **Usage of sipm_spectrum.cxx**
+
 compile:$ g++ sipm_spectrum.cxx -o sipm_spectrum.exe `root-config --cflags --libs` 
+
 $./sipm_spectrum.exe sipm_spectrum.cfg
